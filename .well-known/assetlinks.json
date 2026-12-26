@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "uz.englishfun.app",
+    "sha256_cert_fingerprints": ["36:D5:59:E9:08:49:D8:D9:0F:44:13:56:82:AF:7A:37:11:48:79:2A:88:10:04:94:C0:8E:60:C9:2F:F4:42:27"]
+  }
+}]
